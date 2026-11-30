@@ -1,28 +1,28 @@
 class Foffice < Formula
   desc "Lay out, render, edit, and compare DOCX documents with Microsoft Word's pagination"
   homepage "https://f-office.org"
-  version "0.1.0"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/osolmaz/f-office/releases/download/v#{version}/foffice-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "8e6081034448cbbd53f33787c34f13e5e0cf9248124218c363df152316fa2e13"
+      sha256 "86687a200c3754c6334e7a2ddf94e28083ebac7566369fe9c1ad4e7d9ac79deb"
     end
     on_intel do
       url "https://github.com/osolmaz/f-office/releases/download/v#{version}/foffice-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "9d7f4d0e351c51ad90210f3d973d504971128cb7cd6e214c072be0808fcf6bf8"
+      sha256 "2dbe8551905aedd38e41ede273c51fb287224f924c1ed696b50d33f1a1d0ecdb"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/osolmaz/f-office/releases/download/v#{version}/foffice-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1d55d30ceb7ae934d1a7fd87d1b826092c87e3900c8e540445fdbc82166f4d73"
+      sha256 "3ecc9db101f4c5846c9cde7b532a5331f7d710354c9524fc27bb1b74ce2a7012"
     end
     on_intel do
       url "https://github.com/osolmaz/f-office/releases/download/v#{version}/foffice-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "098cd7b7510b5e096d590ea1ddd17331f1f17545444f0c4a763cb2da39cb5ffa"
+      sha256 "2c302deb426349ec8d962ce63b8089c891a33693778b0d08c66dfd2369643582"
     end
   end
 
